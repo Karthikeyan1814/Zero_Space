@@ -1,0 +1,45 @@
+:root {
+  /* Dark Theme (Default — Obsidian + Orange & Yellow/Gold) */
+  --bg-page: #09090b;
+  --bg-surface: #121110;
+  --bg-surface-hover: #191714;
+  --bg-glass: rgba(9, 9, 11, 0.8);
+  --text-primary: #fafafa;
+  --text-secondary: #a8a29e;
+  --text-muted: #78716c;
+  --border-hairline: rgba(255, 255, 255, 0.085);
+  --border-hover: rgba(249, 115, 22, 0.42);
+  --accent-gold: #facc15;
+  --accent-orange: #f97316;
+  --accent-blue: #f97316;
+  --accent-soft: rgba(249, 115, 22, 0.12);
+  --shadow-card: 0 24px 60px -20px rgba(0, 0, 0, 0.7), 0 0 40px -18px rgba(249, 115, 22, 0.18);
+  --logo-pill-bg: rgba(255, 255, 255, 0.05);
+  --logo-filter: drop-shadow(0 2px 10px rgba(250, 204, 21, 0.25));
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.light {
+  /* White Theme — Crisp Architectural Light + Brighter Borders + Warm Orange & Gold */
+  --bg-page: #ffffff;
+  --bg-surface: #fcfbf8;
+  --bg-surface-hover: #f7f4ec;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --text-primary: #09090b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+  --border-hairline: rgba(203, 213, 225, 0.68);
+  --border-hover: rgba(234, 88, 12, 0.42);
+  --accent-gold: #eab308;
+  --accent-orange: #ea580c;
+  --accent-blue: #ea580c;
+  --accent-soft: rgba(234, 88, 12, 0.09);
+  --shadow-card: 0 24px 55px -22px rgba(15, 23, 42, 0.1);
+  --logo-pill-bg: #09090b;
+  --logo-filter: drop-shadow(0 4px 12px rgba(9, 9, 11, 0.14));
+}
