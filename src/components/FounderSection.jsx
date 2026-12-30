@@ -25,7 +25,7 @@ const TEAM_MEMBERS = [
   {
     num: '03',
     name: 'Yuvanesh',
-    role: 'Web Design and Visual Designer',
+    role: 'Full Stack Developer and Motion Graphics Designer',
     caption:
       'Shaping modern website interfaces, bold brand visuals, and high-converting design systems that make every digital product stand out.',
   },
